@@ -192,6 +192,7 @@ Essa experiência contribuiu para o meu desenvolvimento na área de ciberseguran
 - [Rapid7 — Metasploitable 2](https://docs.rapid7.com/metasploit/metasploitable-2/) — documentação do ambiente vulnerável.
 - [DVWA — Repositório oficial](https://github.com/digininja/DVWA) — documentação da aplicação web.
 - [Oracle VirtualBox — Host-only Networking](https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/networkingdetails.html) — documentação sobre redes virtuais.
+- 
 
 ---
 
